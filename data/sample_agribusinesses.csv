@@ -1,0 +1,7 @@
+enterprise_id,name,enterprise_type,region,annual_revenue_ugx,operating_expenses_ugx,current_assets_ugx,current_liabilities_ugx,total_debt_ugx,annual_debt_service_ugx,actual_output,benchmark_output,post_harvest_loss_pct,offtake_contracts_count,market_channels_count,has_digital_records,staff_trained_pct,governance_score,climate_risk_score,price_volatility_score,biosecurity_score,expansion_land_or_capacity_pct,audit_ready
+AGR-001,Rwenzori Arabica Growers Ltd,Crop,Kasese,450000000,290000000,180000000,85000000,120000000,45000000,1850,2000,6.5,3,4,True,85,82,35,40,80,75,True
+AGR-002,Luwero Pineapple & Fruit Co,Crop,Luwero,280000000,235000000,95000000,90000000,150000000,60000000,14.2,20.0,18.0,1,2,False,50,55,65,70,60,40,False
+AGR-003,Mbarara Ankole Dairy Farm,Livestock,Mbarara,620000000,410000000,250000000,110000000,200000000,65000000,92.0,95.0,3.0,2,3,True,90,88,30,35,90,80,True
+AGR-004,Gulu Poultry & Hatchery Hub,Livestock,Gulu,195000000,178000000,60000000,72000000,110000000,48000000,74.0,92.0,9.5,0,2,False,45,50,55,75,52,30,False
+AGR-005,Jinja Nile Grain Millers,Processing,Jinja,980000000,740000000,420000000,190000000,310000000,95000000,84.0,90.0,2.5,4,5,True,88,85,25,45,88,70,True
+AGR-006,Mbale Highland Horticulture,Crop,Mbale,320000000,245000000,130000000,70000000,95000000,38000000,16.8,18.5,11.0,2,3,True,72,70,48,50,74,65,True
